@@ -1,0 +1,225 @@
+{
+ "_avertissement": "Données entièrement fictives (noms, SIREN, offres) pour la démonstration.",
+ "entreprises": [
+  {
+   "siren": "FICTIF-01",
+   "nom": "Transports Calanque Express",
+   "naf": "49.41A",
+   "ville": "Marseille",
+   "departement": "13",
+   "date_creation": "2024-07-21",
+   "tranche_effectif": "00",
+   "dirigeant_identifie": false,
+   "offres_actives": 11
+  },
+  {
+   "siren": "FICTIF-02",
+   "nom": "Logis'Sud Entrepôts",
+   "naf": "52.10B",
+   "ville": "Vitrolles",
+   "departement": "13",
+   "date_creation": "2025-10-02",
+   "tranche_effectif": "11",
+   "dirigeant_identifie": true,
+   "offres_actives": 0
+  },
+  {
+   "siren": "FICTIF-03",
+   "nom": "Rhône Fret Services",
+   "naf": "49.41B",
+   "ville": "Arles",
+   "departement": "13",
+   "date_creation": "2026-02-08",
+   "tranche_effectif": "00",
+   "dirigeant_identifie": true,
+   "offres_actives": 0
+  },
+  {
+   "siren": "FICTIF-04",
+   "nom": "Atelier Mistral BTP",
+   "naf": "43.12A",
+   "ville": "Aubagne",
+   "departement": "13",
+   "date_creation": "2023-04-21",
+   "tranche_effectif": "12",
+   "dirigeant_identifie": true,
+   "offres_actives": 0
+  },
+  {
+   "siren": "FICTIF-05",
+   "nom": "Provence Messagerie",
+   "naf": "53.20Z",
+   "ville": "Marseille",
+   "departement": "13",
+   "date_creation": "2026-01-08",
+   "tranche_effectif": "00",
+   "dirigeant_identifie": true,
+   "offres_actives": 0
+  },
+  {
+   "siren": "FICTIF-06",
+   "nom": "Étang de Berre Logistique",
+   "naf": "52.29A",
+   "ville": "Martigues",
+   "departement": "13",
+   "date_creation": "2026-03-18",
+   "tranche_effectif": "00",
+   "dirigeant_identifie": true,
+   "offres_actives": 11
+  },
+  {
+   "siren": "FICTIF-07",
+   "nom": "Garrigue Terrassement",
+   "naf": "43.12A",
+   "ville": "Salon-de-Provence",
+   "departement": "13",
+   "date_creation": "2024-02-19",
+   "tranche_effectif": "11",
+   "dirigeant_identifie": true,
+   "offres_actives": 3
+  },
+  {
+   "siren": "FICTIF-08",
+   "nom": "Sainte-Victoire Location",
+   "naf": "77.12Z",
+   "ville": "Aix-en-Provence",
+   "departement": "13",
+   "date_creation": "2023-10-02",
+   "tranche_effectif": "11",
+   "dirigeant_identifie": true,
+   "offres_actives": 11
+  },
+  {
+   "siren": "FICTIF-09",
+   "nom": "Massilia Colis",
+   "naf": "53.20Z",
+   "ville": "Marseille",
+   "departement": "13",
+   "date_creation": "2025-08-19",
+   "tranche_effectif": "03",
+   "dirigeant_identifie": true,
+   "offres_actives": 1
+  },
+  {
+   "siren": "FICTIF-10",
+   "nom": "Huveaune Transports",
+   "naf": "49.41A",
+   "ville": "Aubagne",
+   "departement": "13",
+   "date_creation": "2024-12-25",
+   "tranche_effectif": "01",
+   "dirigeant_identifie": false,
+   "offres_actives": 2
+  },
+  {
+   "siren": "FICTIF-11",
+   "nom": "Côte Bleue Manutention",
+   "naf": "52.24A",
+   "ville": "Martigues",
+   "departement": "13",
+   "date_creation": "2026-06-24",
+   "tranche_effectif": "03",
+   "dirigeant_identifie": true,
+   "offres_actives": 0
+  },
+  {
+   "siren": "FICTIF-12",
+   "nom": "Luberon VRD",
+   "naf": "42.11Z",
+   "ville": "Pertuis",
+   "departement": "13",
+   "date_creation": "2026-03-25",
+   "tranche_effectif": "02",
+   "dirigeant_identifie": false,
+   "offres_actives": 6
+  },
+  {
+   "siren": "FICTIF-13",
+   "nom": "Port-Saint-Louis Stockage",
+   "naf": "52.10B",
+   "ville": "Port-Saint-Louis-du-Rhône",
+   "departement": "13",
+   "date_creation": "2023-11-03",
+   "tranche_effectif": "NN",
+   "dirigeant_identifie": true,
+   "offres_actives": 3
+  },
+  {
+   "siren": "FICTIF-14",
+   "nom": "Alpilles Frigo Transport",
+   "naf": "49.41A",
+   "ville": "Tarascon",
+   "departement": "13",
+   "date_creation": "2025-10-16",
+   "tranche_effectif": "11",
+   "dirigeant_identifie": true,
+   "offres_actives": 0
+  },
+  {
+   "siren": "FICTIF-15",
+   "nom": "Camargue Convoyage",
+   "naf": "49.41B",
+   "ville": "Arles",
+   "departement": "13",
+   "date_creation": "2023-05-16",
+   "tranche_effectif": "12",
+   "dirigeant_identifie": true,
+   "offres_actives": 0
+  },
+  {
+   "siren": "FICTIF-16",
+   "nom": "Vieux-Port Courses",
+   "naf": "53.20Z",
+   "ville": "Marseille",
+   "departement": "13",
+   "date_creation": "2025-11-19",
+   "tranche_effectif": "12",
+   "dirigeant_identifie": true,
+   "offres_actives": 2
+  },
+  {
+   "siren": "FICTIF-17",
+   "nom": "Étoile Travaux Publics",
+   "naf": "42.11Z",
+   "ville": "Gardanne",
+   "departement": "13",
+   "date_creation": "2026-09-14",
+   "tranche_effectif": "00",
+   "dirigeant_identifie": true,
+   "offres_actives": 3
+  },
+  {
+   "siren": "FICTIF-18",
+   "nom": "Durance Distribution",
+   "naf": "46.90Z",
+   "ville": "Aix-en-Provence",
+   "departement": "13",
+   "date_creation": "2023-08-02",
+   "tranche_effectif": "01",
+   "dirigeant_identifie": true,
+   "offres_actives": 0
+  },
+  {
+   "siren": "FICTIF-19",
+   "nom": "Calanques Facility",
+   "naf": "81.10Z",
+   "ville": "La Ciotat",
+   "departement": "13",
+   "date_creation": "2024-07-13",
+   "tranche_effectif": "NN",
+   "dirigeant_identifie": true,
+   "offres_actives": 0
+  },
+  {
+   "siren": "FICTIF-20",
+   "nom": "Prado Services B2B",
+   "naf": "82.99Z",
+   "ville": "Marseille",
+   "departement": "13",
+   "date_creation": "2026-09-09",
+   "tranche_effectif": "01",
+   "dirigeant_identifie": true,
+   "offres_actives": 11
+  }
+ ]
+}
